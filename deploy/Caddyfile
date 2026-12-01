@@ -17,3 +17,9 @@ calc.acw33firstliveproj.online {
     encode gzip
     reverse_proxy is373-studio-calculator-calculator-1:8000
 }
+
+# IS373 individual RAG app: Save Point (separate compose project in ~/apps/savepoint)
+savepoint.acw33firstliveproj.online {
+    encode gzip
+    reverse_proxy savepoint:8000
+}
